@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <!-- Menu responsivo.txt -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hardware e Periféricos</title>
+    <style>
+        /* Enquadrar a pagina.txt e Body.txt */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f9;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        /* Menu.txt e Menu na horizontal.txt */
+        nav {
+            background-color: #222;
+            padding: 15px;
+        }
+
+        nav ul {
+            /* Remover os marcadores.txt */
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        nav a {
+            /* Remover as linhas do link.txt */
+            text-decoration: none;
+            color: #fff;
+            font-weight: bold;
+            padding: 8px 15px;
+            transition: 0.3s;
+        }
+
+        /* Passar o mouse no Menu.txt */
+        nav a:hover {
+            background-color: #007bff;
+            border-radius: 5px;
+        }
+
+        /* sessão.txt e alinhar ao centro.txt */
+        section {
+            max-width: 900px;
+            margin: 30px auto;
+            padding: 20px;
+            background: #fff;
+            border-radius: 8px;
+            text-align: center;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        /* h1,h2,h3.txt */
+        h1 {
+            color: #007bff;
+            margin-bottom: 10px;
+        }
+
+        h2 {
+            color: #444;
+            margin-bottom: 15px;
+        }
+
+        h3 {
+            color: #666;
+            margin-top: 15px;
+        }
+
+        /* img, video.txt */
+        img, video {
+            max-width: 100%;
+            height: auto;
+            margin-top: 15px;
+            border-radius: 8px;
+        }
+
+        /* rodapé.txt */
+        footer {
+            background-color: #222;
+            color: #fff;
+            text-align: center;
+            padding: 15px;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Menu -->
+    <nav>
+        <ul>
+            <li><a href="#inicio">Início</a></li>
+            <li><a href="#mouse">Mouse</a></li>
+            <li><a href="#placa-mae">Placa-Mãe</a></li>
+            <li><a href="#contato">Contato</a></li>
+        </ul>
+    </nav>
+
+    <!-- Sessão 1: Tema principal -->
+    <section id="mouse">
+        <h1>Tudo sobre o Mouse</h1>
+        <h2>História, funcionamento e tipos</h2>
+        <p>O mouse é um periférico de entrada essencial para a navegação em computadores, permitindo controlar o cursor na tela com precisão.</p>
+        <h3>Principais Modelos</h3>
+        <p>Óptico, Laser, Sem Fio (Wireless) e Gamer.</p>
+        <!-- Substitua pelos arquivos da sua pasta -->
+        <img src="mouse.jpg" alt="Imagem de um mouse">
+    </section>
+
+    <!-- Sessão 2: Conteúdo complementar (placa-mãe.txt) -->
+    <section id="placa-mae">
+        <h2>Conexão com a Placa-Mãe</h2>
+        <p>Os mouses atuais conectam-se às portas USB integradas diretamente na placa-mãe do computador.</p>
+        <video controls>
+            <source src="demonstracao.mp4" type="video/mp4">
+            Seu navegador não suporta vídeos.
+        </video>
+    </section>
+
+    <!-- Rodapé -->
+    <footer id="contato">
+        <p>Desenvolvido na aula de Informática &copy; 2026</p>
+    </footer>
+
+</body>
+</html>

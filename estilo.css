@@ -1,0 +1,187 @@
+:root {
+  --bg: #09090b;
+  --card: #13131a;
+  --roxo: #8b5cf6;
+  --roxo-brilho: #a855f7;
+  --verde: #10b981;
+  --texto: #f4f4f5;
+  --cinza: #a1a1aa;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--texto);
+  line-height: 1.6;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* MENU SUPERIOR */
+header {
+  background: rgba(9, 9, 11, 0.95);
+  border-bottom: 1px solid #27272a;
+  padding: 18px 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: 900;
+  letter-spacing: 3px;
+  color: #fff;
+  text-decoration: none;
+}
+
+.logo span {
+  color: var(--roxo-brilho);
+}
+
+nav a {
+  color: var(--cinza);
+  text-decoration: none;
+  margin-left: 24px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  transition: 0.2s;
+  padding-bottom: 4px;
+}
+
+nav a:hover, nav a.ativo {
+  color: #fff;
+  border-bottom: 2px solid var(--roxo-brilho);
+}
+
+/* CONTEÚDO PRINCIPAL */
+main {
+  flex: 1;
+  padding: 50px 8%;
+  max-width: 1100px;
+  width: 100%;
+  margin: auto;
+}
+
+h1 {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+}
+
+h2 {
+  font-size: 1.8rem;
+  margin-bottom: 10px;
+  border-left: 4px solid var(--roxo-brilho);
+  padding-left: 14px;
+}
+
+.subtitulo {
+  color: var(--cinza);
+  margin-bottom: 35px;
+}
+
+/* BOTÕES */
+.btn {
+  display: inline-block;
+  padding: 12px 26px;
+  border-radius: 8px;
+  font-weight: bold;
+  text-decoration: none;
+  transition: 0.2s;
+  cursor: pointer;
+  border: none;
+  font-size: 0.95rem;
+}
+
+.btn-primario {
+  background: var(--roxo);
+  color: #fff;
+  box-shadow: 0 0 20px rgba(139, 92, 246, 0.35);
+}
+
+.btn-primario:hover {
+  background: var(--roxo-brilho);
+}
+
+.btn-secundario {
+  background: #1f1f27;
+  color: #fff;
+  border: 1px solid #3f3f46;
+}
+
+.btn-secundario:hover {
+  border-color: var(--roxo-brilho);
+}
+
+/* CARDS E GRIDS */
+.card {
+  background: var(--card);
+  border: 1px solid #27272a;
+  padding: 24px;
+  border-radius: 12px;
+}
+
+.grid-3 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
+}
+
+/* LISTA DE MÚSICAS */
+.lista-musicas {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.faixa {
+  background: var(--card);
+  border: 1px solid #27272a;
+  padding: 18px 22px;
+  border-radius: 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.faixa:hover {
+  border-color: var(--roxo);
+}
+
+.btn-baixar {
+  background: rgba(16, 185, 129, 0.15);
+  color: var(--verde);
+  border: 1px solid var(--verde);
+  padding: 9px 16px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-size: 0.9rem;
+  font-weight: bold;
+}
+
+.btn-baixar:hover {
+  background: var(--verde);
+  color: #000;
+}
+
+/* RODAPÉ */
+footer {
+  text-align: center;
+  padding: 30px 20px;
+  color: var(--cinza);
+  font-size: 0.85rem;
+  border-top: 1px solid #1f1f23;
+  margin-top: 50px;
+}

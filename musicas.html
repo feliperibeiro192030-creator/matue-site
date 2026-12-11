@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MATUÊ | Músicas</title>
+  <link rel="stylesheet" href="estilo.css" />
+</head>
+<body>
+
+  <header>
+    <a href="index.html" class="logo">MATUÊ<span>30</span></a>
+    <nav>
+      <a href="index.html">Início</a>
+      <a href="musicas.html" class="ativo">Músicas</a>
+      <a href="agenda.html">Agenda</a>
+      <a href="sobre.html">Sobre</a>
+    </nav>
+  </header>
+
+  <main>
+    <h2>Músicas & Downloads</h2>
+    <p class="subtitulo">Ouça direto no player ou clique em baixar para salvar o MP3 de teste.</p>
+
+    <div class="card" style="margin-bottom: 30px; border-color: var(--roxo);">
+      <small style="color: var(--cinza);">Tocando agora:</small>
+      <h3 id="musica-atual" style="margin-bottom: 10px;">Nenhuma música selecionada</h3>
+      <audio id="player" controls style="width: 100%;"></audio>
+    </div>
+
+    <div class="lista-musicas">
+      <div class="faixa">
+        <div>
+          <h3>01. Máquina do Tempo (Beat Demo)</h3>
+          <span style="color: var(--cinza); font-size: 0.85rem;">Álbum: Máquina do Tempo • 30PRAUM</span>
+        </div>
+        <div style="display: flex; gap: 10px;">
+          <button class="btn btn-primario" onclick="tocar('Máquina do Tempo (Beat Demo)', 'https://soundhelix.com')">▶ Tocar</button>
+          <a class="btn-baixar" href="https://soundhelix.com" download="Maquina-do-Tempo.mp3" target="_blank">⬇ Baixar</a>
+        </div>
+      </div>
+
+      <div class="faixa">
+        <div>
+          <h3>02. Quer Voar (Beat Demo)</h3>
+          <span style="color: var(--cinza); font-size: 0.85rem;">Single • 30PRAUM</span>
+        </div>
+        <div style="display: flex; gap: 10px;">
+          <button class="btn btn-primario" onclick="tocar('Quer Voar (Beat Demo)', 'https://soundhelix.com')">▶ Tocar</button>
+          <a class="btn-baixar" href="https://soundhelix.com" download="Quer-Voar.mp3" target="_blank">⬇ Baixar</a>
+        </div>
+      </div>
+
+      <div class="faixa">
+        <div>
+          <h3>03. 333 (Beat Demo)</h3>
+          <span style="color: var(--cinza); font-size: 0.85rem;">Álbum: 333 • 30PRAUM</span>
+        </div>
+        <div style="display: flex; gap: 10px;">
+          <button class="btn btn-primario" onclick="tocar('333 (Beat Demo)', 'https://soundhelix.com')">▶ Tocar</button>
+          <a class="btn-baixar" href="https://soundhelix.com" download="333.mp3" target="_blank">⬇ Baixar</a>
+        </div>
+      </div>
+
+      <div class="faixa">
+        <div>
+          <h3>04. Vampiro (Beat Demo)</h3>
+          <span style="color: var(--cinza); font-size: 0.85rem;">Single • 30PRAUM</span>
+        </div>
+        <div style="display: flex; gap: 10px;">
+          <button class="btn btn-primario" onclick="tocar('Vampiro (Beat Demo)', 'https://soundhelix.com')">▶ Tocar</button>
+          <a class="btn-baixar" href="https://soundhelix.com" download="Vampiro.mp3" target="_blank">⬇ Baixar</a>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    Site protótipo desenvolvido para testes • Layout inspirado em Matuê / 30PRAUM
+  </footer>
+
+  <script>
+    function tocar(nome, url) {
+      document.getElementById('musica-atual').textContent = nome;
+      const player = document.getElementById('player');
+      player.src = url;
+      player.play();
+    }
+  </script>
+
+</body>
+</html>
